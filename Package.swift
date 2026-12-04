@@ -13,9 +13,6 @@ let package = Package(
     ],
     products: [
         .library(name: "Always", targets: ["Always"]),
-
-        .library(name: "Always Foundation Integration", targets: ["Always Foundation Integration"]),
-        .library(name: "Always Test Support", targets: ["Always Test Support"]),
     ],
     dependencies: [],
     targets: [
@@ -24,26 +21,10 @@ let package = Package(
             dependencies: [],
             path: "Sources/Always"
         ),
-
-        .target(
-            name: "Always Foundation Integration",
-            dependencies: [
-                .target(name: "Always")
-            ],
-            path: "Sources/Always Foundation Integration"
-        ),
-        .target(
-            name: "Always Test Support",
-            dependencies: [
-                .target(name: "Always")
-            ],
-            path: "Tests/Support"
-        ),
         .testTarget(
             name: "Always Tests",
             dependencies: [
-                .target(name: "Always"),
-                .target(name: "Always Test Support"),
+                .target(name: "Always")
             ],
             path: "Tests/Always Tests"
         ),
