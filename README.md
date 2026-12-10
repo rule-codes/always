@@ -22,3 +22,9 @@ Class: atom.
 ### Always
 
 - `Always` (struct)
+
+## Laws
+
+- `Always.Laws.equality(_:_:)`
+- `Always.Laws.hashing(_:_:)`
+- `Always.Laws.preservation(_:_:)`
