@@ -1,3 +1,24 @@
 # always
 
-Use this package when you need a named carrier for a constant value, one that other packages extend with behaviour that ignores its input and yields that value (parser's parser that consumes nothing, for example). Start from `Always<Value>`. To wrap a single value as a container, including a noncopyable or nonescapable one, use the single package instead.
+Use this package when you need a named carrier for a constant value, one that other packages extend with behaviour that ignores its input and yields that value (parser's parser that consumes nothing, for example).
+
+Class: atom.
+
+## Products
+
+- `Always` (library)
+- `Always Test Support` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Always
+
+- `Always` (struct)

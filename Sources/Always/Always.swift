@@ -1,3 +1,4 @@
+@frozen
 public struct Always<Value> {
 
     public let value: Value
@@ -9,3 +10,7 @@ public struct Always<Value> {
 }
 
 extension Always: Swift::Sendable where Value: Swift::Sendable {}
+
+extension Always: Swift::Equatable where Value: Swift::Equatable {}
+
+extension Always: Swift::Hashable where Value: Swift::Hashable {}

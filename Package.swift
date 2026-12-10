@@ -12,7 +12,8 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Always", targets: ["Always"])
+        .library(name: "Always", targets: ["Always"]),
+        .library(name: "Always Test Support", targets: ["Always Test Support"]),
     ],
     dependencies: [],
     targets: [
@@ -21,10 +22,18 @@ let package = Package(
             dependencies: [],
             path: "Sources/Always"
         ),
+        .target(
+            name: "Always Test Support",
+            dependencies: [
+                .target(name: "Always")
+            ],
+            path: "Tests/Support"
+        ),
         .testTarget(
             name: "Always Tests",
             dependencies: [
-                .target(name: "Always")
+                .target(name: "Always"),
+                .target(name: "Always Test Support"),
             ],
             path: "Tests/Always Tests"
         ),
